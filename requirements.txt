@@ -1,2 +1,8 @@
+<<<<<<< HEAD
 spacy
 pandas
+=======
+numpy
+pandas
+re
+>>>>>>> 0bbb728fde3d414bbb5ff148bc831b943a928219
